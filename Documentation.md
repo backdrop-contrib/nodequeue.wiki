@@ -15,13 +15,13 @@ to print backward:
 The '' in the line above is an optional title field. Feel free to put
 something here, but it's not terribly necessary in a block.
 
-Programmatically displaying nodes from a Queue
----------------------------------------------------------
+## Programmatically displaying nodes from a Queue
 
 The following funcitons can be used to display nodes from a subqueue, based on their position.
-For more customized displays of content from a queue, please use the Views module (http://drupal.org/project/views).
-For the most up to date Nodequeue API information, see http://drupal.org/node/293117.
-Programmatic Ways of Displaying Content from a Queue
+For more customized displays of content from a queue, please use a Views.
+For the most up to date Nodequeue API information, see https://github.com/backdrop-contrib/nodequeue/blob/7.x-2.x/nodequeue.api.php.
+
+## Programmatic Ways of Displaying Content from a Queue
 
 Nodequeue provides several functions which simplify getting a loaded node object from the front, back or a random position in a queue. For more selecting or displaying content in a more specific or complicated way, the Views module is probably your best bet.
 
